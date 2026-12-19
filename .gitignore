@@ -28,3 +28,7 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# skill-sync uretir (kurulumda olusur)
+.claude/skills/source-command-*/
+.kiro/skills/source-command-*/
