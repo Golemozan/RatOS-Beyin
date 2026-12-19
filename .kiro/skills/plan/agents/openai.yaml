@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implementation Plan"
+  short_description: "Plan architecture before implementation"
+  default_prompt: "Use $plan to follow the RatOS plan workflow."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaydet"
+  short_description: "Save the full session into RatOS memory"
+  default_prompt: "Use $kaydet to follow the RatOS kaydet workflow."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quick Dev"
+  short_description: "Ship small changes with runtime verification"
+  default_prompt: "Use $quick-dev to follow the RatOS quick-dev workflow."

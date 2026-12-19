@@ -1,0 +1,4 @@
+interface:
+  display_name: "Systematic Debug"
+  short_description: "Debug failures with a systematic workflow"
+  default_prompt: "Use $debug to follow the RatOS debug workflow."

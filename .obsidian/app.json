@@ -1,0 +1,11 @@
+{
+  "userIgnoreFilters": [
+    "/node_modules/",
+    "/(^|\\/)\\.git(\\/|$)/",
+    ".claude/handoff",
+    ".claude/worktrees",
+    ".build",
+    "tmp",
+    ".scratch"
+  ]
+}

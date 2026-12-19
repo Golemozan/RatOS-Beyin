@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blindspot Scan"
+  short_description: "Map unknown risks before entering a domain"
+  default_prompt: "Use $blindspot to follow the RatOS blindspot workflow."

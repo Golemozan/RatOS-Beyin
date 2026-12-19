@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Audit"
+  short_description: "Scan architecture quality and design debt"
+  default_prompt: "Use $audit-architecture to follow the RatOS audit-architecture workflow."

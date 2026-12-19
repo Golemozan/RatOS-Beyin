@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Review"
+  short_description: "Review diffs for bugs security and simplicity"
+  default_prompt: "Use $review to follow the RatOS review workflow."

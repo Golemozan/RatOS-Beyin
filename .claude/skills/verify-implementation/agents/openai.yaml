@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Implementation"
+  short_description: "Verify changes through real runtime behavior"
+  default_prompt: "Use $verify-implementation to follow the RatOS verify-implementation workflow."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capture Gotcha"
+  short_description: "Persist lessons from surprising failures"
+  default_prompt: "Use $gotcha to follow the RatOS gotcha workflow."

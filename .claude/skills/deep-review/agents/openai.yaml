@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Review"
+  short_description: "Run a deep adversarial code review"
+  default_prompt: "Use $deep-review to follow the RatOS deep-review workflow."

@@ -1,0 +1,30 @@
+# Makineye ozel kurulum (kur.ps1 uretir)
+.beyin-runtime.json
+.beyin-runtime.json.bak
+.claude/settings.local.json
+.codex/hooks.json
+.codex/config.toml
+.omp/
+.opencode/
+.pi/
+.mcp.json
+
+# Motor calisma durumu
+__pycache__/
+.claude/hooks/.state/
+.codex/hooks/.state/
+.claude/scripts/.state/*
+!.claude/scripts/.state/.gitkeep
+.claude/handoff/
+.claude/.backup/
+.claude/.skill-backups/
+
+# Obsidian
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

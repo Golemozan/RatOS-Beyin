@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Handoff"
+  short_description: "Verify external advice against live code"
+  default_prompt: "Use $deep-handoff to follow the RatOS deep-handoff workflow."

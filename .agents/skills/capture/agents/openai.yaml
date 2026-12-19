@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vault Capture"
+  short_description: "Turn raw thoughts into structured vault notes"
+  default_prompt: "Use $capture to follow the RatOS capture workflow."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understanding Quiz"
+  short_description: "Test understanding after a major change"
+  default_prompt: "Use $quiz to follow the RatOS quiz workflow."

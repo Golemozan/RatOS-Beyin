@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vault Health"
+  short_description: "Audit links metadata and memory health"
+  default_prompt: "Use $vault-health to follow the RatOS vault-health workflow."
